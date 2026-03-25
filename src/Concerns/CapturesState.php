@@ -188,6 +188,7 @@ trait CapturesState
             'queue:monitor',
             'reverb:start',
             'schedule:list',
+            'octane:status',
         ];
     }
 
